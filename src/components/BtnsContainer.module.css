@@ -1,0 +1,9 @@
+
+.btnsContainer{
+  width: 277px;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  padding: 23px;
+  gap: 20px;
+}
